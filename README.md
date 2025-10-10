@@ -44,14 +44,14 @@ cat urls.txt | ./qsmod -no-encode test
 ## Installation
 ### Build from source
 ```sh
-git clone https://github.com/saeed0xf/qsmod.git
+git clone https://github.com/saeed0x1/qsmod.git
 cd qsmod
 go build -o qsmod main.go
 ```
 
 ### Install directly using Go
 ```sh
-go install github.com/saeed0xf/qsmod@latest
+go install github.com/saeed0x1/qsmod@latest
 ```
 
 ## License
