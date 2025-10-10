@@ -1,4 +1,4 @@
-module github.com/saeed0xf/qsmod
+module github.com/saeed0x1/qsmod
 
 go 1.25.0
 
